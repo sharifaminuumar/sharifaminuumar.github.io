@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharif Aminu</title>
+<meta name="description" content="Sharif Aminu, software developer in Accra, Ghana. Python, JavaScript and web apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a2540;--deep:#071b30;--band:#0d2e4f;--ink:#ffffff;--soft:#b9cbe0;--sky:#8fd3ff;--pink:#ff5c8a;--line:rgba(143,211,255,.18);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(7,27,48,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{font-weight:700;color:var(--ink);font-size:18px}
+.brand span{color:var(--pink)}
+.links{display:flex;gap:6px;flex-wrap:wrap}
+.links a{color:var(--soft);padding:10px 12px;font-size:15px;font-weight:500}
+.links a:hover{color:var(--ink);text-decoration:none}
+@media(max-width:640px){.links a:not(.cta){display:none}}
+.cta{background:var(--pink);color:#fff!important;border-radius:999px;padding:10px 18px!important}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:72px 0 80px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding:48px 0 56px}}
+.where{color:var(--sky);font-weight:500;margin:0 0 14px}
+h1{font-weight:300;font-size:clamp(44px,7vw,76px);line-height:1.02;margin:0 0 20px;letter-spacing:-.02em}
+h1 b{font-weight:700}
+.lead{color:var(--soft);font-size:19px;max-width:34em;margin:0 0 30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px}
+.btn:hover{text-decoration:none}
+.btn.main{background:var(--pink);color:#fff}
+.btn.ghost{border:1px solid var(--sky);color:var(--sky)}
+.art{width:100%;height:auto;display:block}
+.pulse{animation:p 2.4s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+section{padding:88px 0}
+.band{background:var(--band)}
+.deep{background:var(--deep)}
+h2{font-size:clamp(32px,4.5vw,46px);line-height:1.08;font-weight:700;margin:0 0 14px;letter-spacing:-.01em}
+.sub{color:var(--soft);max-width:40em;margin:0 0 44px}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:start}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.about p{margin:0 0 16px;color:var(--soft);max-width:38em}
+.about p strong{color:var(--ink)}
+.facts{display:grid;gap:14px}
+.fact{border-left:3px solid var(--sky);padding:6px 0 6px 18px}
+.fact .k{color:var(--soft);font-size:14px}
+.fact .v{font-size:20px;font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.sk{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:26px}
+.sk h3{margin:0 0 6px;font-size:20px}
+.sk p{margin:0 0 16px;color:var(--soft);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{font-size:14px;padding:5px 12px;border-radius:999px;background:rgba(143,211,255,.12);color:var(--sky)}
+.sk.learn{border-color:rgba(255,92,138,.45)}
+.sk.learn .tags li{background:rgba(255,92,138,.14);color:#ffb3c7}
+.projects{display:grid;gap:24px}
+.pj{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px}
+@media(max-width:720px){.pj{grid-template-columns:minmax(0,1fr)}}
+.pj svg{width:100%;height:auto;display:block;border-radius:12px}
+.pj h3{font-size:26px;margin:0 0 8px}
+.pj p{color:var(--soft);margin:0 0 14px}
+.pj .acts{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-weight:600}
+.pj .acts a{min-height:44px;display:inline-flex;align-items:center}
+.now{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;background:linear-gradient(0deg,rgba(255,92,138,.08),rgba(255,92,138,.08)),var(--band);border:1px solid rgba(255,92,138,.35);border-radius:20px;padding:32px}
+@media(max-width:720px){.now{grid-template-columns:minmax(0,1fr)}}
+.now h3{margin:0 0 8px;font-size:24px}
+.now p{margin:0;color:var(--soft)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.ct{display:flex;gap:16px;align-items:center;padding:24px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line);color:var(--ink);min-height:96px}
+.ct:hover{border-color:var(--sky);text-decoration:none}
+.ct svg{flex:none;width:40px;height:40px}
+.ct .k{color:var(--soft);font-size:14px}
+.ct .v{font-weight:600;font-size:18px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--soft);font-size:14px;background:var(--deep)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#top">Sharif Aminu<span>.</span></a>
+  <div class="links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a class="cta" href="#contact">Contact</a>
+  </div>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <p class="where">Software developer in Accra, Ghana</p>
+    <h1>I build <b>practical software</b> that people use every day.</h1>
+    <p class="lead">Python, JavaScript and web apps. Right now I'm building the software that runs Zeemed Technologies, an electronics and home appliances shop in Accra.</p>
+    <div class="btns">
+      <a class="btn main" href="#projects">See my projects</a>
+      <a class="btn ghost" href="https://github.com/sharifaminuumar">GitHub</a>
+    </div>
+  </div>
+  <svg class="art" viewBox="0 0 520 440" role="img" aria-label="Drawing of a laptop showing code, linked to a server and a phone by a small network">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123a63"/><stop offset="1" stop-color="#0a2540"/></linearGradient>
+    </defs>
+    <circle cx="270" cy="210" r="200" fill="#0d2e4f"/>
+    <circle cx="270" cy="210" r="140" fill="none" stroke="#8fd3ff" stroke-opacity=".15" stroke-dasharray="3 7"/>
+    <g stroke="#8fd3ff" stroke-width="2" stroke-opacity=".55" fill="none">
+      <path d="M250 250 C 330 250, 360 130, 420 120"/>
+      <path d="M250 250 C 300 320, 380 330, 430 320"/>
+      <path d="M150 200 C 110 140, 90 110, 80 90"/>
+    </g>
+    <!-- server -->
+    <g transform="translate(392 52)">
+      <rect width="84" height="120" rx="10" fill="url(#g1)" stroke="#8fd3ff" stroke-opacity=".6"/>
+      <g fill="#8fd3ff" fill-opacity=".25"><rect x="12" y="14" width="60" height="22" rx="4"/><rect x="12" y="48" width="60" height="22" rx="4"/><rect x="12" y="82" width="60" height="22" rx="4"/></g>
+      <circle class="pulse" cx="62" cy="25" r="4" fill="#5ee6a8"/><circle class="pulse" cx="62" cy="59" r="4" fill="#5ee6a8" style="animation-delay:.6s"/><circle class="pulse" cx="62" cy="93" r="4" fill="#ff5c8a" style="animation-delay:1.2s"/>
+    </g>
+    <!-- phone -->
+    <g transform="translate(412 270)">
+      <rect width="62" height="112" rx="12" fill="url(#g1)" stroke="#8fd3ff" stroke-opacity=".6"/>
+      <rect x="8" y="14" width="46" height="80" rx="4" fill="#071b30"/>
+      <rect x="14" y="22" width="34" height="8" rx="3" fill="#ff5c8a"/>
+      <rect x="14" y="36" width="26" height="5" rx="2" fill="#8fd3ff" fill-opacity=".5"/>
+      <rect x="14" y="46" width="30" height="5" rx="2" fill="#8fd3ff" fill-opacity=".5"/>
+      <rect x="14" y="62" width="34" height="22" rx="4" fill="#8fd3ff" fill-opacity=".2"/>
+    </g>
+    <!-- router -->
+    <g transform="translate(40 52)">
+      <rect y="22" width="86" height="34" rx="8" fill="url(#g1)" stroke="#8fd3ff" stroke-opacity=".6"/>
+      <path d="M20 22 L14 0 M66 22 L72 0" stroke="#8fd3ff" stroke-width="3" stroke-linecap="round"/>
+      <circle class="pulse" cx="22" cy="39" r="3.5" fill="#5ee6a8"/><circle class="pulse" cx="36" cy="39" r="3.5" fill="#5ee6a8" style="animation-delay:.8s"/><circle cx="50" cy="39" r="3.5" fill="#8fd3ff" fill-opacity=".4"/>
+    </g>
+    <!-- laptop -->
+    <g transform="translate(90 170)">
+      <rect width="250" height="160" rx="12" fill="#123a63" stroke="#8fd3ff" stroke-opacity=".7"/>
+      <rect x="12" y="12" width="226" height="136" rx="6" fill="#071b30"/>
+      <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12">
+        <text x="24" y="36" fill="#ff5c8a">def</text><text x="52" y="36" fill="#ffffff">daily_sales(day):</text>
+        <text x="40" y="56" fill="#8fd3ff">orders</text><text x="86" y="56" fill="#b9cbe0">= shop.orders(day)</text>
+        <text x="40" y="76" fill="#8fd3ff">total</text><text x="80" y="76" fill="#b9cbe0">= sum(o.price</text>
+        <text x="68" y="94" fill="#b9cbe0">for o in orders)</text>
+        <text x="40" y="114" fill="#ff5c8a">return</text><text x="88" y="114" fill="#ffffff">total</text>
+        <rect class="pulse" x="126" y="104" width="8" height="13" fill="#8fd3ff"/>
+      </g>
+      <path d="M-24 160 H274 L258 182 H-8 Z" fill="#1a4a78" stroke="#8fd3ff" stroke-opacity=".5"/>
+      <rect x="100" y="164" width="50" height="6" rx="3" fill="#0a2540"/>
+    </g>
+    <circle cx="490" cy="40" r="5" fill="#ff5c8a"/><circle cx="30" cy="360" r="4" fill="#8fd3ff"/><circle cx="500" cy="230" r="3" fill="#8fd3ff"/>
+  </svg>
+</div>
+
+<section id="about" class="band">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <p>I'm <strong>Sharif Aminu</strong>, a software developer based in Accra. I like building things that solve real problems for real people: tools a shop uses every day, websites customers can trust, and small apps that save someone time.</p>
+      <p>Most of my work happens close to the business. At Zeemed Technologies I work on the shop's website and the software behind its daily sales, stock and reports, so I see straight away whether something I build actually helps.</p>
+      <p>Next, I'm going deeper into <strong>networking and system administration</strong>, which I plan to study at university. I want to understand the whole stack, from the code down to the network it runs on.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="k">Based in</div><div class="v">Accra, Ghana</div></div>
+      <div class="fact"><div class="k">Main languages</div><div class="v">Python and JavaScript</div></div>
+      <div class="fact"><div class="k">Currently building</div><div class="v"><a href="https://zeemedtechnologies.shop">Zeemed Technologies</a> software</div></div>
+      <div class="fact"><div class="k">Learning next</div><div class="v">Networking and system administration</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="sub">The tools I use to take an idea from a first sketch to something live on the web.</p>
+    <div class="skills" id="skillGrid"></div>
+  </div>
+</section>
+
+<section id="projects" class="deep">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <p class="sub">A few of my public projects. Each one is live or has its code on GitHub.</p>
+    <div class="projects" id="projectList"></div>
+    <div style="height:24px"></div>
+    <div class="now">
+      <div>
+        <h3>Now: software for Zeemed Technologies</h3>
+        <p>The shop's website and the in-store software for sales, stock, profit tracking and customer texts. Most of this code is private, but you can see the shop online.</p>
+      </div>
+      <a class="btn main" href="https://zeemedtechnologies.shop">Visit the shop</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band">
+  <div class="wrap">
+    <h2>Let's work together</h2>
+    <p class="sub">Have a project, a job or a question? Reach me on LinkedIn or GitHub.</p>
+    <div class="contact">
+      <a class="ct" href="https://www.linkedin.com/in/otr-sharif-aminu/">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#8fd3ff"/><path fill="#0a2540" d="M11 16h4v13h-4zM13 10.5a2.3 2.3 0 1 1 0 4.6 2.3 2.3 0 0 1 0-4.6zM18 16h3.8v1.8c.6-1 1.9-2.1 4-2.1 4.2 0 5 2.7 5 6.3V29h-4v-6.2c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V29H18z"/></svg>
+        <div><div class="k">LinkedIn</div><div class="v">Sharif Aminu</div></div>
+      </a>
+      <a class="ct" href="https://github.com/sharifaminuumar">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffffff"/><path fill="#0a2540" d="M20 8a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 20 8z"/></svg>
+        <div><div class="k">GitHub</div><div class="v">sharifaminuumar</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Sharif Aminu · Accra, Ghana</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+  const skills=[
+    {t:'Backend',d:'Server code, data and the logic behind an app.',i:['Python','Flask','SQLAlchemy','SQL','REST APIs']},
+    {t:'Frontend',d:'Pages and screens people actually enjoy using.',i:['JavaScript','HTML','CSS','Responsive design']},
+    {t:'Tools and delivery',d:'Getting code tested, shipped and kept running.',i:['Git and GitHub','GitHub Actions','Vercel','Render','Supabase']},
+    {t:'Learning now',d:'What I'm studying next, from the basics up.',i:['Networking','System administration','Linux','Security basics'],c:'learn'}
+  ];
+  document.getElementById('skillGrid').innerHTML=skills.map(s=>`<div class="sk ${s.c||''}"><h3>${s.t}</h3><p>${s.d}</p><ul class="tags">${s.i.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+  const pic={
+    edu:`<svg viewBox="0 0 260 160" aria-hidden="true"><rect width="260" height="160" fill="#123a63"/><path d="M130 34 64 62l66 28 66-28z" fill="#8fd3ff"/><path d="M94 76v26c0 10 72 10 72 0V76l-36 15z" fill="#8fd3ff" fill-opacity=".6"/><path d="M196 62v34" stroke="#ff5c8a" stroke-width="4"/><circle cx="196" cy="100" r="6" fill="#ff5c8a"/><g fill="#ffffff" fill-opacity=".85"><rect x="40" y="124" width="36" height="8" rx="4"/><rect x="40" y="124" width="180" height="8" rx="4" fill-opacity=".15"/><rect x="40" y="138" width="130" height="8" rx="4" fill="#ff5c8a"/></g></svg>`,
+    sys:`<svg viewBox="0 0 260 160" aria-hidden="true"><rect width="260" height="160" fill="#071b30"/><rect x="28" y="22" width="204" height="116" rx="10" fill="#0d2e4f" stroke="#8fd3ff" stroke-opacity=".5"/><rect x="28" y="22" width="204" height="18" rx="9" fill="#8fd3ff" fill-opacity=".15"/><circle cx="40" cy="31" r="3" fill="#ff5c8a"/><circle cx="50" cy="31" r="3" fill="#8fd3ff"/><path d="M78 58v30a16 16 0 0 0 32 0V58" fill="none" stroke="#8fd3ff" stroke-width="5" stroke-linecap="round"/><path d="M80 82h28v6a14 14 0 0 1-28 0z" fill="#ff5c8a"/><rect x="72" y="52" width="44" height="7" rx="3.5" fill="#ffffff"/><g fill="#ffffff"><rect x="136" y="58" width="76" height="9" rx="4.5"/><rect x="136" y="74" width="56" height="6" rx="3" fill-opacity=".45"/><rect x="136" y="86" width="64" height="6" rx="3" fill-opacity=".45"/><rect x="136" y="104" width="50" height="16" rx="8" fill="#ff5c8a"/></g></svg>`,
+    up:`<svg viewBox="0 0 260 160" aria-hidden="true"><rect width="260" height="160" fill="#123a63"/><path d="M24 104h44l12-36 18 64 16-48 10 20h112" fill="none" stroke="#5ee6a8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="200" cy="44" r="18" fill="#5ee6a8" fill-opacity=".2"/><circle cx="200" cy="44" r="8" fill="#5ee6a8"/><text x="24" y="38" font-family="Hanken Grotesk,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Site is up</text></svg>`
+  };
+  const projects=[
+    {n:'EduPredict Ghana',p:'edu',d:'A full-stack web app that works out a student's WASSCE Best-6 aggregate and checks it against the entry rules of 14 Ghanaian universities and 770 programmes. Free, with no account needed.',i:['Python','Flask','SQLAlchemy','JavaScript'],live:'https://edupredict-ghana.onrender.com',code:'https://github.com/sharifaminuumar/university-admission-predictor'},
+    {n:'SysLab Diagnostics',p:'sys',d:'A website for SysLab Diagnostics And Wellness Hub, a medical lab: its lab services, ultrasound, health packages and patient support, with a clean, accessible design.',i:['HTML','CSS','JavaScript'],live:'https://sharifaminuumar.github.io/syslab',code:'https://github.com/sharifaminuumar/syslab'},
+    {n:'zeemed-uptime',p:'up',d:'Watches the Zeemed shop website every 5 minutes and posts in Slack when it stops opening or comes back. It also warns before the domain or security certificate runs out. Free, on GitHub Actions.',i:['Python','GitHub Actions'],code:'https://github.com/sharifaminuumar/zeemed-uptime'}
+  ];
+  document.getElementById('projectList').innerHTML=projects.map(x=>`<article class="pj">${pic[x.p]}<div><h3>${x.n}</h3><p>${x.d}</p><ul class="tags">${x.i.map(t=>`<li>${t}</li>`).join('')}</ul><div class="acts">${x.live?`<a href="${x.live}">Live site →</a>`:''}<a href="${x.code}">Code on GitHub →</a></div></div></article>`).join('');
+  document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
