@@ -221,7 +221,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     {t:'Backend',d:'Server code, data and the logic behind an app.',i:['Python','Flask','SQLAlchemy','SQL','REST APIs']},
     {t:'Frontend',d:'Pages and screens people actually enjoy using.',i:['JavaScript','HTML','CSS','Responsive design']},
     {t:'Tools and delivery',d:'Getting code tested, shipped and kept running.',i:['Git and GitHub','GitHub Actions','Vercel','Render','Supabase']},
-    {t:'Learning now',d:'What I'm studying next, from the basics up.',i:['Networking','System administration','Linux','Security basics'],c:'learn'}
+    {t:'Learning now',d:'What I’m studying next, from the basics up.',i:['Networking','System administration','Linux','Security basics'],c:'learn'}
   ];
   document.getElementById('skillGrid').innerHTML=skills.map(s=>`<div class="sk ${s.c||''}"><h3>${s.t}</h3><p>${s.d}</p><ul class="tags">${s.i.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
 
@@ -231,7 +231,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     up:`<svg viewBox="0 0 260 160" aria-hidden="true"><rect width="260" height="160" fill="#123a63"/><path d="M24 104h44l12-36 18 64 16-48 10 20h112" fill="none" stroke="#5ee6a8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="200" cy="44" r="18" fill="#5ee6a8" fill-opacity=".2"/><circle cx="200" cy="44" r="8" fill="#5ee6a8"/><text x="24" y="38" font-family="Hanken Grotesk,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Site is up</text></svg>`
   };
   const projects=[
-    {n:'EduPredict Ghana',p:'edu',d:'A full-stack web app that works out a student's WASSCE Best-6 aggregate and checks it against the entry rules of 14 Ghanaian universities and 770 programmes. Free, with no account needed.',i:['Python','Flask','SQLAlchemy','JavaScript'],live:'https://edupredict-ghana.onrender.com',code:'https://github.com/sharifaminuumar/university-admission-predictor'},
+    {n:'EduPredict Ghana',p:'edu',d:'A full-stack web app that works out a student’s WASSCE Best-6 aggregate and checks it against the entry rules of 14 Ghanaian universities and 770 programmes. Free, with no account needed.',i:['Python','Flask','SQLAlchemy','JavaScript'],live:'https://edupredict-ghana.onrender.com',code:'https://github.com/sharifaminuumar/university-admission-predictor'},
     {n:'SysLab Diagnostics',p:'sys',d:'A website for SysLab Diagnostics And Wellness Hub, a medical lab: its lab services, ultrasound, health packages and patient support, with a clean, accessible design.',i:['HTML','CSS','JavaScript'],live:'https://sharifaminuumar.github.io/syslab',code:'https://github.com/sharifaminuumar/syslab'},
     {n:'zeemed-uptime',p:'up',d:'Watches the Zeemed shop website every 5 minutes and posts in Slack when it stops opening or comes back. It also warns before the domain or security certificate runs out. Free, on GitHub Actions.',i:['Python','GitHub Actions'],code:'https://github.com/sharifaminuumar/zeemed-uptime'}
   ];
