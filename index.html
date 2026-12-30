@@ -6,9 +6,9 @@
 <title>Sharif Aminu</title>
 <meta name="description" content="Sharif Aminu, software developer in Accra, Ghana. Web apps in Python and JavaScript, and the everyday software for Zeemed Technologies.">
 <meta name="theme-color" content="#f5c32c">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Shade&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -94,19 +94,17 @@ section{padding:clamp(64px,9vw,112px) 0;border-top:4px solid var(--ink)}
 .sub{margin-top:14px;max-width:36em;font-size:18px}
 
 /* Project signboards */
-.signs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,36px);margin-top:clamp(36px,5vw,56px);align-items:start}
+.signs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,36px);margin-top:clamp(36px,5vw,56px);align-items:stretch}
 @media (max-width:1000px){.signs{grid-template-columns:minmax(0,1fr);max-width:620px}}
 .pj{padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:14px;color:var(--paint)}
 .pj.red{background:var(--red)}.pj.blue{background:var(--blue)}.pj.green{background:var(--green)}
-.pj:nth-child(2){margin-top:clamp(0px,3vw,40px)}
+
 @media (max-width:1000px){.pj:nth-child(2){margin-top:0}}
-.pj .art{background:var(--yellow);border:3px solid var(--ink);border-radius:12px;display:grid;place-items:center;padding:14px;aspect-ratio:16/10}
-.pj .art svg{width:100%;height:100%}
 .pj h3{font-family:"Bungee",sans-serif;font-size:clamp(24px,2.4vw,30px);line-height:1.05}
 .pj p{color:rgba(255,252,242,.92)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
-.tags li{font-size:14px;font-weight:700;padding:3px 12px;border:2px solid var(--ink);border-radius:999px;background:var(--paint);color:var(--ink)}
-.pj .plates{margin-top:6px}
+.pj .built{font-size:15px;font-weight:700;color:var(--paint)}
+.pj .fact{align-self:flex-start;font-family:"Bungee",sans-serif;font-size:15px;line-height:1.25;background:var(--yellow);color:var(--ink);border:3px solid var(--ink);border-radius:10px;padding:8px 12px;rotate:-1deg}
+.pj .plates{margin-top:auto;padding-top:6px}
 
 /* Zeemed */
 .now{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:end}
@@ -125,16 +123,15 @@ section{padding:clamp(64px,9vw,112px) 0;border-top:4px solid var(--ink)}
 .facts dt{font-size:14px;color:var(--soft);font-weight:600}
 .facts dd{margin:2px 0 0;font-weight:800;font-size:18px}
 
-/* Skills */
-.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(28px,4vw,44px)}
-@media (max-width:1000px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.skills{grid-template-columns:minmax(0,1fr)}}
-.skill{padding:22px;color:var(--ink)}
-.skill h3{font-family:"Bungee",sans-serif;font-size:20px}
-.skill p{font-size:15px;color:var(--soft);margin-top:6px}
-.skill ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:4px;font-weight:700}
-.skill:nth-child(1) h3{color:var(--red)}.skill:nth-child(2) h3{color:var(--blue)}.skill:nth-child(3) h3{color:var(--green)}
-.skill:nth-child(4){background:var(--blue);color:var(--paint)}.skill:nth-child(4) h3{color:var(--yellow)}.skill:nth-child(4) p{color:rgba(255,252,242,.85)}
+/* Tools */
+.tools{margin-top:clamp(28px,4vw,44px);padding:clamp(18px,3vw,32px) clamp(20px,3vw,36px);color:var(--blue);max-width:980px}
+.tools dl{margin:0}
+.tools div{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:8px 24px;padding:16px 0;border-bottom:2px dashed rgba(26,20,16,.25);color:var(--ink)}
+.tools div:last-child{border-bottom:0}
+.tools dt{font-family:"Bungee",sans-serif;font-size:20px;line-height:1.3}
+.tools div:nth-child(1) dt{color:var(--red)}.tools div:nth-child(2) dt{color:var(--blue)}.tools div:nth-child(3) dt{color:var(--green)}.tools div:nth-child(4) dt{color:var(--ink)}
+.tools dd{margin:0;font-weight:600;font-size:18px}
+@media (max-width:600px){.tools div{grid-template-columns:minmax(0,1fr)}}
 
 /* Contact */
 .ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:clamp(28px,4vw,44px)}
@@ -167,7 +164,7 @@ footer a{color:var(--yellow)}
       <div class="board main-board tilt-l hang">
         <h1 class="name">Sharif Aminu</h1>
         <p class="trade">Software developer, Accra</p>
-        <p class="say">I build web apps in Python and JavaScript, and right now the everyday software behind Zeemed Technologies, an electronics and home appliances shop.</p>
+        <p class="say">I build web apps in Python and JavaScript. Right now I’m building the software for Zeemed Technologies, an electronics and home appliances shop in Accra.</p>
         <div class="plates">
           <a class="plate blue" href="#work">See my work</a>
           <a class="plate white" href="https://github.com/sharifaminuumar">GitHub</a>
@@ -175,15 +172,15 @@ footer a{color:var(--yellow)}
         </div>
       </div>
       <div>
-        <div class="board list-board tilt-r hang">
+        <div class="board list-board">
           <h2>What I build</h2>
           <ul>
-            <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="#f5c32c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Websites</li>
-            <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="#f5c32c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Web apps</li>
-            <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="#f5c32c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Software for shops</li>
-            <li><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9.5l4 4 8-9" fill="none" stroke="#f5c32c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Website monitoring</li>
+            <li>Websites</li>
+            <li>Web apps</li>
+            <li>Software for shops</li>
+            <li>Website monitoring</li>
           </ul>
-          <p class="note">Next: networking and system administration.</p>
+          <p class="note">Learning next: networking and system administration.</p>
         </div>
         <p class="where"><span class="dot" aria-hidden="true"></span><span>It’s <span class="clock" id="clock">now</span> in Accra</span></p>
       </div>
@@ -193,58 +190,30 @@ footer a{color:var(--yellow)}
   <section id="work" class="wall-paint">
     <div class="wrap">
       <h2 class="head" style="color:var(--red)">Selected work</h2>
-      <p class="sub">A few of my public projects. Each one is live or has its code on GitHub.</p>
+      <p class="sub">Three public projects. Two are live sites, and all three have their code on GitHub.</p>
       <div class="signs">
 
-        <article class="board pj red tilt-l hang">
-          <div class="art" aria-hidden="true">
-            <svg viewBox="0 0 240 150">
-              <rect x="56" y="58" width="128" height="84" rx="8" fill="#fffcf2" stroke="#1a1410" stroke-width="4"/>
-              <g font-family="Bungee,sans-serif" font-size="17" fill="#1a1410"><text x="72" y="92">A1</text><text x="132" y="92">B2</text><text x="72" y="126">B3</text><text x="132" y="126">A1</text></g>
-              <path d="M120 98v34M66 102h108" stroke="#1a1410" stroke-width="3"/>
-              <path d="M120 10 52 36l68 26 68-26z" fill="#1c3fa6" stroke="#1a1410" stroke-width="4" stroke-linejoin="round"/>
-              <path d="M188 36v26" stroke="#1a1410" stroke-width="4"/><circle cx="188" cy="66" r="7" fill="#d7262e" stroke="#1a1410" stroke-width="3"/>
-            </svg>
-          </div>
+        <article class="board pj red hang">
+          <p class="fact">20 universities, 1,100+ programmes</p>
           <h3>EduPredict Ghana</h3>
-          <p>A full-stack web app that works out a student’s WASSCE Best-6 aggregate and checks it against the entry rules of 20 Ghanaian universities and more than 1,100 programmes. Free, with no account needed.</p>
-          <ul class="tags"><li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>JavaScript</li></ul>
+          <p>A full-stack web app that works out a student’s WASSCE Best-6 aggregate and checks it against each university’s entry rules. Free, with no account needed.</p>
+          <p class="built">Built with Python, Flask, SQLAlchemy, JavaScript</p>
           <div class="plates"><a class="plate yellow" href="https://edupredict-ghana.onrender.com">Visit the site</a><a class="plate white" href="https://github.com/sharifaminuumar/university-admission-predictor">View the code</a></div>
         </article>
 
-        <article class="board pj blue tilt-r hang">
-          <div class="art" aria-hidden="true">
-            <svg viewBox="0 0 240 150">
-              <rect x="100" y="16" width="24" height="44" rx="3" fill="#fffcf2" stroke="#1a1410" stroke-width="4"/>
-              <path d="M100 60 64 132q-3 8 8 8h80q11 0 8-8L124 60z" fill="#fffcf2" stroke="#1a1410" stroke-width="4" stroke-linejoin="round"/>
-              <path d="M81 100h62l14 30q2 6-5 6H72q-7 0-5-6z" fill="#1c3fa6"/>
-              <g fill="#fffcf2"><circle cx="100" cy="116" r="5"/><circle cx="122" cy="108" r="3.5"/><circle cx="128" cy="124" r="4"/></g>
-              <rect x="176" y="28" width="24" height="108" rx="12" fill="#fffcf2" stroke="#1a1410" stroke-width="4"/>
-              <path d="M178 88h20v36a10 10 0 0 1-20 0z" fill="#d7262e"/>
-              <g fill="#12854a" stroke="#1a1410" stroke-width="3"><circle cx="150" cy="30" r="8"/><circle cx="160" cy="50" r="5"/></g>
-            </svg>
-          </div>
+        <article class="board pj blue hang">
+          <p class="fact">Bookings go straight to WhatsApp</p>
           <h3>SysLab Diagnostics</h3>
-          <p>A website for SysLab Diagnostics And Wellness Hub, a medical lab: its lab services, ultrasound, health packages and patient support, with appointment and help requests sent straight to the lab’s WhatsApp.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p>A website for SysLab Diagnostics And Wellness Hub, a medical lab: its lab services, ultrasound, health packages and patient support, with forms for appointments and questions.</p>
+          <p class="built">Built with HTML, CSS, JavaScript</p>
           <div class="plates"><a class="plate yellow" href="https://sharifaminuumar.github.io/syslab">Visit the site</a><a class="plate white" href="https://github.com/sharifaminuumar/syslab">View the code</a></div>
         </article>
 
-        <article class="board pj green tilt-l hang">
-          <div class="art" aria-hidden="true">
-            <svg viewBox="0 0 240 150">
-              <rect x="40" y="40" width="112" height="98" rx="6" fill="#fffcf2" stroke="#1a1410" stroke-width="4"/>
-              <path d="M34 40h124l-10-22H44z" fill="#d7262e" stroke="#1a1410" stroke-width="4" stroke-linejoin="round"/>
-              <rect x="80" y="92" width="32" height="46" fill="#1c3fa6" stroke="#1a1410" stroke-width="4"/>
-              <path d="M50 70h20l8-16 12 30 9-14h44" fill="none" stroke="#12854a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M184 52a20 20 0 0 1 20 20v22l8 10h-56l8-10V72a20 20 0 0 1 20-20z" fill="#1c3fa6" stroke="#1a1410" stroke-width="4" stroke-linejoin="round"/>
-              <circle cx="184" cy="112" r="7" fill="#fffcf2" stroke="#1a1410" stroke-width="3"/>
-              <path d="M214 50l8-8M154 50l-8-8" stroke="#1a1410" stroke-width="4" stroke-linecap="round"/>
-            </svg>
-          </div>
+        <article class="board pj green hang">
+          <p class="fact">Checks the shop site every 5 minutes</p>
           <h3>zeemed-uptime</h3>
-          <p>Watches the Zeemed shop website every 5 minutes and posts in Slack when it stops opening or comes back. It also warns before the domain or security certificate runs out. Free, on GitHub Actions.</p>
-          <ul class="tags"><li>Python</li><li>GitHub Actions</li></ul>
+          <p>Watches the Zeemed shop website and posts in Slack when it stops opening or comes back. It also warns before the domain or security certificate runs out. Free, on GitHub Actions.</p>
+          <p class="built">Built with Python, GitHub Actions</p>
           <div class="plates"><a class="plate yellow" href="https://github.com/sharifaminuumar/zeemed-uptime">View the code</a></div>
         </article>
 
@@ -267,11 +236,11 @@ footer a{color:var(--yellow)}
       <h2 class="head">About me</h2>
       <div class="about">
         <div class="text">
-          <p>I like building things that solve real problems for real people: tools a shop uses every day, websites customers can trust, and small apps that save someone time.</p>
-          <p>Most of my work happens close to the business. At Zeemed Technologies I work on the shop’s website and the software behind its daily sales, stock and reports, so I see straight away whether something I build actually helps.</p>
-          <p>Next, I’m going deeper into networking and system administration, which I plan to study at university. I want to understand the whole stack, from the code down to the network it runs on.</p>
+          <p>Most of what I build gets used every day: a shop’s website, the software behind its sales and stock, and small tools that save time.</p>
+          <p>At Zeemed Technologies I build the website and the software behind daily sales, stock and reports, so I see straight away whether something I made actually helps.</p>
+          <p>Next I want to learn networking and system administration properly. I plan to study them at university.</p>
         </div>
-        <dl class="board facts tilt-r">
+        <dl class="board facts">
           <div><dt>Based in</dt><dd>Accra, Ghana</dd></div>
           <div><dt>Main languages</dt><dd>Python and JavaScript</dd></div>
           <div><dt>Currently building</dt><dd>Software for <a href="https://zeemedtechnologies.shop">Zeemed Technologies</a></dd></div>
@@ -283,13 +252,14 @@ footer a{color:var(--yellow)}
 
   <section id="skills" class="wall-yellow">
     <div class="wrap">
-      <h2 class="head">Skills</h2>
-      <p class="sub">The tools I use to take an idea from a first sketch to something live on the web.</p>
-      <div class="skills">
-        <div class="board skill hang"><h3>Backend</h3><p>Server code, data and the logic behind an app.</p><ul><li>Python</li><li>Flask</li><li>SQLAlchemy</li><li>SQL</li><li>REST APIs</li></ul></div>
-        <div class="board skill hang"><h3>Frontend</h3><p>Pages and screens people enjoy using.</p><ul><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Responsive design</li></ul></div>
-        <div class="board skill hang"><h3>Delivery</h3><p>Getting code tested, shipped and kept running.</p><ul><li>Git and GitHub</li><li>GitHub Actions</li><li>Vercel</li><li>Render</li><li>Supabase</li></ul></div>
-        <div class="board skill hang"><h3>Learning now</h3><p>What I’m studying next, from the basics up.</p><ul><li>Networking</li><li>System administration</li><li>Linux</li><li>Security basics</li></ul></div>
+      <h2 class="head">Tools I use</h2>
+      <div class="board tools">
+        <dl>
+          <div><dt>Backend</dt><dd>Python, Flask, SQLAlchemy, SQL, REST APIs</dd></div>
+          <div><dt>Frontend</dt><dd>JavaScript, HTML, CSS, responsive design</dd></div>
+          <div><dt>Shipping</dt><dd>Git and GitHub, GitHub Actions, Vercel, Render, Supabase</dd></div>
+          <div><dt>Learning</dt><dd>Networking, system administration, Linux, security basics</dd></div>
+        </dl>
       </div>
     </div>
   </section>
@@ -297,13 +267,13 @@ footer a{color:var(--yellow)}
   <section id="contact" class="wall-green">
     <div class="wrap">
       <h2 class="head" style="color:var(--yellow)">Find me here</h2>
-      <p class="sub">Have a project, a job or a question? Reach me on LinkedIn or GitHub.</p>
+      <p class="sub">For a project, a job or a question, message me on LinkedIn or GitHub.</p>
       <div class="ways">
-        <a class="board way tilt-l hang" href="https://www.linkedin.com/in/otr-sharif-aminu/">
+        <a class="board way hang" href="https://www.linkedin.com/in/otr-sharif-aminu/">
           <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="2" y="2" width="48" height="48" rx="12" fill="#1c3fa6" stroke="#1a1410" stroke-width="3"/><path fill="#fffcf2" d="M14 21h5v17h-5zM16.5 13.5a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM23 21h4.8v2.4c.8-1.3 2.5-2.8 5.2-2.8 5.4 0 6.4 3.5 6.4 8.1V38h-5v-8.1c0-1.9 0-4.4-2.7-4.4s-3.1 2.1-3.1 4.3V38h-5z"/></svg>
           <span><span class="k">LinkedIn</span><span class="v">Sharif Aminu</span></span>
         </a>
-        <a class="board way tilt-r hang" href="https://github.com/sharifaminuumar">
+        <a class="board way hang" href="https://github.com/sharifaminuumar">
           <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="2" y="2" width="48" height="48" rx="12" fill="#d7262e" stroke="#1a1410" stroke-width="3"/><path fill="#fffcf2" d="M26 11a15 15 0 0 0-4.7 29.2c.8.1 1-.3 1-.7v-2.6c-4.2.9-5-1.8-5-1.8-.7-1.7-1.7-2.2-1.7-2.2-1.4-.9.1-.9.1-.9 1.5.1 2.3 1.5 2.3 1.5 1.3 2.3 3.5 1.6 4.4 1.2.1-1 .5-1.6.9-2-3.3-.4-6.8-1.7-6.8-7.4 0-1.6.6-3 1.5-4-.1-.4-.7-1.9.1-4 0 0 1.3-.4 4.1 1.5a14 14 0 0 1 7.5 0c2.9-1.9 4.1-1.5 4.1-1.5.8 2.1.3 3.6.1 4 1 1 1.5 2.4 1.5 4 0 5.8-3.5 7-6.8 7.4.5.5 1 1.4 1 2.8v4.1c0 .4.3.9 1 .7A15 15 0 0 0 26 11z"/></svg>
           <span><span class="k">GitHub</span><span class="v">sharifaminuumar</span></span>
         </a>
