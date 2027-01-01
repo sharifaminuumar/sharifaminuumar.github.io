@@ -5,291 +5,445 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sharif Aminu</title>
 <meta name="description" content="Sharif Aminu, software developer in Accra, Ghana. Web apps in Python and JavaScript, and the everyday software for Zeemed Technologies.">
-<meta name="theme-color" content="#f5c32c">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="icon" href="icon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="icon" href="mark-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="mark-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Bungee+Shade&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Atkinson+Hyperlegible+Next:wght@400;600;700&display=swap" rel="stylesheet">
+<script>
+  try { if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("anim"); } catch (e) {}
+</script>
 <style>
 :root{
-  color-scheme:light;
-  --yellow:#f5c32c;--blue:#1c3fa6;--red:#d7262e;--green:#12854a;
-  --ink:#1a1410;--paint:#fffcf2;--soft:#4a4038;
+  --ink:#22150D;--soft:#5E5048;--paper:#ffffff;
+  --orange:#D95F0E;--green:#17763F;--blue:#2556D9;--brown:#6E4226;
   --ease-out:cubic-bezier(0.23,1,0.32,1);
-  --wrap:1200px;--gut:clamp(16px,4vw,40px);
+  --wrap:1280px;--gut:clamp(20px,5.5vw,80px);
+  --display:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--yellow);color:var(--ink);font:500 17px/1.6 "Archivo",system-ui,sans-serif;overflow-x:clip}
-::selection{background:var(--ink);color:var(--yellow)}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
-p{margin:0}
-h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
-p,li{text-wrap:pretty}
-a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:2px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;color-scheme:light;background:var(--paper);color:var(--ink);font:400 18px/1.55 "Atkinson Hyperlegible Next",system-ui,sans-serif;overflow-x:clip}
+::selection{background:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:900;line-height:.95;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:2px}
+.wrap{max-width:calc(var(--wrap) + 2*var(--gut));margin:0 auto;padding:0 var(--gut)}
+.muted{color:var(--soft)}
 
-/* Top strip */
-header{position:sticky;top:0;z-index:5;background:var(--blue);color:var(--paint);border-bottom:4px solid var(--ink)}
-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
-.home{font-family:"Bungee",sans-serif;font-size:17px;text-decoration:none;white-space:nowrap}
+/* Header */
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:2px solid var(--ink)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;height:72px}
+.home{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.logo{display:block;width:48px;height:48px;transition:transform 220ms var(--ease-out)}
+@media (hover:hover){.home:hover .logo{transform:rotate(-6deg) scale(1.06)}}
 .menu{display:flex;list-style:none;margin:0 -10px 0 0;padding:0}
-.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;text-decoration:none;font-weight:700;font-size:15px}
-@media (hover:hover){.menu a:hover{color:var(--yellow)}}
-
-/* Painted board */
-.board{background:var(--paint);border:4px solid var(--ink);border-radius:18px;box-shadow:8px 8px 0 var(--ink);position:relative}
-.board::before{content:"";position:absolute;inset:8px;border:2px solid currentColor;border-radius:11px;opacity:.2;pointer-events:none}
-.tilt-l{rotate:-1.2deg}.tilt-r{rotate:1deg}
-@media (hover:hover) and (prefers-reduced-motion:no-preference){
-  .hang{transition:rotate 260ms var(--ease-out),translate 260ms var(--ease-out)}
-  .hang:hover{rotate:0deg;translate:0 -4px}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-weight:700;font-size:17px;text-decoration:none}
+@media (hover:hover){.menu a{transition:color 160ms ease}.menu a:hover{color:var(--blue)}}
+.progress{position:absolute;left:0;right:0;bottom:-2px;height:3px;transform-origin:left;transform:scaleX(0);
+  background:linear-gradient(90deg,var(--orange) 0 25%,var(--green) 25% 50%,var(--blue) 50% 75%,var(--brown) 75%)}
+@supports not (animation-timeline: scroll()){.progress{display:none}}
+@supports (animation-timeline: scroll()){
+  .progress{animation:grow linear both;animation-timeline:scroll(root)}
+  @keyframes grow{to{transform:scaleX(1)}}
 }
 
-/* Plates (buttons) */
-.plates{display:flex;gap:12px;flex-wrap:wrap}
-.plate{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:3px solid var(--ink);border-radius:999px;font-weight:800;text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:translate 140ms var(--ease-out),box-shadow 140ms var(--ease-out)}
-.plate:active{translate:3px 3px;box-shadow:1px 1px 0 var(--ink)}
-.plate.blue{background:var(--blue);color:var(--paint)}
-.plate.red{background:var(--red);color:var(--paint)}
-.plate.white{background:var(--paint);color:var(--ink)}
-.plate.yellow{background:var(--yellow);color:var(--ink)}
-@media (hover:hover){.plate:hover{translate:-1px -1px;box-shadow:5px 5px 0 var(--ink)}}
+/* Buttons */
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border:2px solid var(--ink);border-radius:8px;font-weight:700;text-decoration:none;transition:transform 140ms var(--ease-out),background-color 160ms ease,color 160ms ease,border-color 160ms ease}
+.btn.solid{background:var(--ink);color:#fff}
+.btn:active{transform:scale(.97)}
+@media (hover:hover){.btn:hover{background:var(--ink);color:#fff}.btn.solid:hover{background:var(--blue);border-color:var(--blue)}}
 
 /* Hero */
-.hero{padding:clamp(40px,7vw,88px) 0 clamp(56px,8vw,104px)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(28px,4vw,48px);align-items:center}
-@media (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
-.main-board{padding:clamp(24px,4vw,48px);color:var(--red)}
-.name{font-family:"Bungee Shade",system-ui,sans-serif;font-size:clamp(44px,9.4vw,128px);line-height:.95;color:var(--red);margin-left:-.03em}
-.trade{font-family:"Bungee",sans-serif;color:var(--blue);font-size:clamp(20px,2.6vw,32px);margin-top:18px;line-height:1.1}
-.say{color:var(--ink);font-size:clamp(17px,1.6vw,20px);margin-top:18px;max-width:32em}
-.main-board .plates{margin-top:26px}
-.list-board{background:var(--blue);color:var(--paint);padding:26px 26px 22px}
-.list-board h2{font-family:"Bungee",sans-serif;font-size:22px;color:var(--yellow)}
-.list-board ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:2px}
-.list-board li{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px;padding:8px 0;border-bottom:2px dashed rgba(255,252,242,.35)}
-.list-board li:last-child{border-bottom:0}
-.list-board li svg{flex:none;width:18px;height:18px}
-.list-board .note{font-size:14px;font-weight:500;opacity:.88;margin-top:10px}
-.where{display:flex;align-items:center;gap:10px;margin-top:22px;font-weight:700}
-.where .dot{width:12px;height:12px;border-radius:50%;background:var(--green);border:2px solid var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:64px;padding-top:clamp(40px,6vw,72px)}
+.hero-text{padding-bottom:clamp(56px,7vw,88px)}
+.name{font-size:clamp(96px,16vw,232px);line-height:.86;letter-spacing:-.01em}
+.name .ln{display:block;overflow:hidden;padding-bottom:.02em}
+.name .ln span{display:block}
+.trade{margin-top:36px;font-size:clamp(22px,2.2vw,30px);font-weight:700;line-height:1.25}
+.intro{margin-top:14px;max-width:620px}
+.hero .btns{margin-top:34px}
+.cable{display:flex;flex-direction:column}
+.wires{display:flex;gap:8px;flex:1;min-height:420px}
+.wire{position:relative;flex:1;max-width:30px;overflow:hidden;border-radius:15px 15px 4px 4px;box-shadow:inset 0 0 0 2px var(--ink);background:var(--c)}
+.wire.st{background:repeating-linear-gradient(135deg,var(--c) 0 9px,#fff 9px 18px)}
+.wire::after{content:"";position:absolute;left:3px;right:3px;top:0;height:22%;border-radius:12px;opacity:0;
+  background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.95) 55%,rgba(255,255,255,0));
+  box-shadow:0 0 14px 2px rgba(255,255,255,.55)}
+.wire.st::after{background:linear-gradient(180deg,transparent,var(--c) 55%,transparent);box-shadow:0 0 14px 2px var(--c)}
+.now-time{display:flex;align-items:center;gap:10px;margin:18px 0 40px;font-size:15px;font-weight:700}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--green)}
 .clock{font-variant-numeric:tabular-nums}
+
+/* Sections */
+section{padding:clamp(56px,8vw,96px) 0}
+.rule-top{border-top:2px solid var(--ink)}
+.head{font-size:clamp(52px,7vw,88px)}
+.section-top{display:flex;justify-content:space-between;align-items:end;gap:40px}
+.section-top p{max-width:420px}
+
+/* Projects */
+.projects{margin-top:clamp(32px,5vw,56px);border-bottom:2px solid var(--ink)}
+.pj{position:relative;display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr) minmax(0,300px);gap:48px;padding:46px 0 40px;overflow:hidden}
+.pj::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--c);transform-origin:left}
+.pj::after{content:"";position:absolute;top:0;left:0;width:120px;height:6px;opacity:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent)}
+.pj h3{font-size:clamp(38px,4vw,56px);line-height:1;color:var(--c)}
+.pj h3 span{display:inline-block;transition:transform 220ms var(--ease-out)}
+@media (hover:hover){.pj:hover h3 span{transform:translateX(8px)}}
+.built{margin-top:14px;font-size:15px;color:var(--soft)}
+.fact{font-weight:700;font-size:22px;line-height:1.3}
+.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:14px;font-weight:700}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+.orange{--c:var(--orange)}.green{--c:var(--green)}.blue{--c:var(--blue)}.brown{--c:var(--brown)}
+
+/* Colour bands */
+.band{color:#fff}
+.band.green{background:var(--green)}.band.blue{background:var(--blue)}.band.brown{background:var(--brown)}
+.zeemed{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:end}
+.zeemed h2{font-size:clamp(44px,5.6vw,72px);line-height:1}
+.zeemed p{margin-top:18px;max-width:720px;font-size:20px}
+.btn.light{background:#fff;color:var(--green);border-color:#fff}
+@media (hover:hover){.btn.light:hover{background:transparent;color:#fff;border-color:#fff}}
+
+.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:80px}
+.about .lead{margin-top:32px;font-size:clamp(20px,2vw,24px);font-weight:700;line-height:1.4}
+.about .more{margin-top:18px;max-width:640px}
+.facts{align-self:end}
+.facts div{padding:18px 0;border-top:2px solid rgba(255,255,255,.5)}
+.facts div:last-child{border-bottom:2px solid rgba(255,255,255,.5)}
+.facts dt{font-size:15px;opacity:.85}
+.facts dd{margin-top:2px;font-weight:700;font-size:20px}
+
+.contact .sub{margin-top:18px;font-size:20px}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:48px}
+.way{position:relative;display:block;padding:28px 32px;background:#fff;color:var(--ink);text-decoration:none;border-radius:12px;overflow:hidden;transition:transform 220ms var(--ease-out)}
+.way .k{display:block;font-family:var(--display);font-weight:900;font-size:clamp(38px,4vw,52px);line-height:1;color:var(--c)}
+.way .v{display:block;margin-top:8px;color:var(--soft)}
+.way::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:100%;background:var(--c);transform:scaleX(0);transform-origin:left;transition:transform 320ms var(--ease-out)}
+@media (hover:hover){.way:hover{transform:translateY(-4px)}.way:hover::after{transform:scaleX(1)}}
+.way:active{transform:scale(.98)}
+.strip{position:relative;display:flex;gap:6px;height:14px;margin-top:72px;overflow:hidden}
+.strip i{flex:1;background:var(--c)}
+.strip i.st{background:repeating-linear-gradient(135deg,var(--c) 0 6px,#fff 6px 12px)}
+.strip::after{content:"";position:absolute;top:0;bottom:0;left:0;width:18%;opacity:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent)}
+canvas.trail{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:24px;font-size:15px}
+
+/* Motion: only when the visitor allows it and the script is running */
 @media (prefers-reduced-motion:no-preference){
-  .main-board{animation:hangin 900ms var(--ease-out) both}
-  .list-board{animation:hangin 900ms 140ms var(--ease-out) both}
-  @keyframes hangin{from{opacity:0;translate:0 -28px;rotate:-4deg}}
+  .anim .wire{animation:plug 760ms var(--ease-out) both;animation-delay:calc(var(--i) * 70ms)}
+  @keyframes plug{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+  .anim .name .ln span{animation:rise 900ms var(--ease-out) both}
+  .anim .name .ln:nth-child(2) span{animation-delay:110ms}
+  @keyframes rise{from{transform:translateY(105%)}}
+  .anim .hero-text .fade,.anim .now-time{animation:fade 600ms 480ms ease-out both}
+  @keyframes fade{from{opacity:0}}
+  .anim.live .wire::after{animation:pulse 2.6s linear infinite;animation-delay:calc(900ms + var(--d))}
+  @keyframes pulse{0%{transform:translateY(-110%);opacity:1}70%{transform:translateY(470%);opacity:1}70.1%,100%{transform:translateY(470%);opacity:0}}
+  .anim.live .dot{animation:beat 2.4s ease-out infinite}
+  @keyframes beat{0%{box-shadow:0 0 0 0 rgba(23,118,63,.55)}80%,100%{box-shadow:0 0 0 10px rgba(23,118,63,0)}}
+  .anim .pj::before{transform:scaleX(0);transition:transform 900ms var(--ease-out)}
+  .anim .pj.in::before{transform:scaleX(1)}
+  .anim .pj.in::after{animation:run 1.1s 700ms ease-out both}
+  @keyframes run{0%{opacity:1;transform:translateX(-120px)}90%{opacity:1}100%{opacity:0;transform:translateX(var(--w,1280px))}}
+  .anim .strip.in::after{animation:sweep 3.2s linear infinite}
+  @keyframes sweep{from{opacity:1;transform:translateX(-100%)}to{opacity:1;transform:translateX(560%)}}
+  .anim.paused .wire::after,.anim.paused .dot{animation-play-state:paused}
 }
+@media (prefers-reduced-motion:reduce){.progress{animation:none;display:none}}
 
-/* Walls */
-section{padding:clamp(64px,9vw,112px) 0;border-top:4px solid var(--ink)}
-.wall-paint{background:var(--paint)}
-.wall-red{background:var(--red);color:var(--paint)}
-.wall-blue{background:var(--blue);color:var(--paint)}
-.wall-yellow{background:var(--yellow)}
-.wall-green{background:var(--green);color:var(--paint)}
-.head{font-family:"Bungee",sans-serif;font-size:clamp(34px,5.4vw,64px);line-height:1}
-.sub{margin-top:14px;max-width:36em;font-size:18px}
-
-/* Project signboards */
-.signs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,36px);margin-top:clamp(36px,5vw,56px);align-items:stretch}
-@media (max-width:1000px){.signs{grid-template-columns:minmax(0,1fr);max-width:620px}}
-.pj{padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;gap:14px;color:var(--paint)}
-.pj.red{background:var(--red)}.pj.blue{background:var(--blue)}.pj.green{background:var(--green)}
-
-@media (max-width:1000px){.pj:nth-child(2){margin-top:0}}
-.pj h3{font-family:"Bungee",sans-serif;font-size:clamp(24px,2.4vw,30px);line-height:1.05}
-.pj p{color:rgba(255,252,242,.92)}
-.pj .built{font-size:15px;font-weight:700;color:var(--paint)}
-.pj .fact{align-self:flex-start;font-family:"Bungee",sans-serif;font-size:15px;line-height:1.25;background:var(--yellow);color:var(--ink);border:3px solid var(--ink);border-radius:10px;padding:8px 12px;rotate:-1deg}
-.pj .plates{margin-top:auto;padding-top:6px}
-
-/* Zeemed */
-.now{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:end}
-@media (max-width:900px){.now{grid-template-columns:minmax(0,1fr)}}
-.now .sub{font-size:19px}
-
-/* About */
-.wall-blue .head{color:var(--yellow)}
-.about{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,64px);margin-top:clamp(28px,4vw,44px);align-items:start}
-@media (max-width:900px){.about{grid-template-columns:minmax(0,1fr)}}
-.about .text p{max-width:36em;color:rgba(255,252,242,.9)}
-.about .text p+p{margin-top:16px}
-.about .text p:first-child{color:var(--paint);font-size:21px;font-weight:700;line-height:1.45}
-.facts{padding:24px;display:grid;gap:16px;color:var(--blue);margin:0}
-.facts div{color:var(--ink)}
-.facts dt{font-size:14px;color:var(--soft);font-weight:600}
-.facts dd{margin:2px 0 0;font-weight:800;font-size:18px}
-
-/* Tools */
-.tools{margin-top:clamp(28px,4vw,44px);padding:clamp(18px,3vw,32px) clamp(20px,3vw,36px);color:var(--blue);max-width:980px}
-.tools dl{margin:0}
-.tools div{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:8px 24px;padding:16px 0;border-bottom:2px dashed rgba(26,20,16,.25);color:var(--ink)}
-.tools div:last-child{border-bottom:0}
-.tools dt{font-family:"Bungee",sans-serif;font-size:20px;line-height:1.3}
-.tools div:nth-child(1) dt{color:var(--red)}.tools div:nth-child(2) dt{color:var(--blue)}.tools div:nth-child(3) dt{color:var(--green)}.tools div:nth-child(4) dt{color:var(--ink)}
-.tools dd{margin:0;font-weight:600;font-size:18px}
-@media (max-width:600px){.tools div{grid-template-columns:minmax(0,1fr)}}
-
-/* Contact */
-.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:clamp(28px,4vw,44px)}
-@media (max-width:700px){.ways{grid-template-columns:minmax(0,1fr)}}
-.way{display:flex;align-items:center;gap:18px;padding:24px 26px;text-decoration:none;color:var(--ink)}
-.way svg{flex:none;width:52px;height:52px}
-.way .k{font-family:"Bungee",sans-serif;font-size:clamp(24px,3vw,32px);line-height:1.05;display:block}
-.way .v{color:var(--soft);font-weight:600;overflow-wrap:anywhere}
-.way:nth-child(1) .k{color:var(--blue)}.way:nth-child(2) .k{color:var(--red)}
-
-footer{background:var(--ink);color:var(--paint);padding:28px 0;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer a{color:var(--yellow)}
-@media (max-width:520px){.board{box-shadow:5px 5px 0 var(--ink)}.tilt-l,.tilt-r{rotate:0deg}}
+/* Tablet and phone */
+@media (max-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:0}
+  .cable{order:-1}
+  .wires{flex:none;min-height:0;height:96px;gap:5px}
+  .wire{max-width:none}
+  .now-time{margin:12px 0 24px}
+  .hero-text{padding-bottom:48px}
+  .trade{margin-top:22px}
+  .section-top{display:block}
+  .section-top p{margin-top:10px}
+  .pj{grid-template-columns:minmax(0,1fr);gap:10px;padding:30px 0 26px}
+  .pj .fact{font-size:18px}
+  .zeemed,.about{grid-template-columns:minmax(0,1fr);gap:24px}
+  .ways{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:24px}
+  .way{padding:20px 22px}
+  .strip{margin-top:40px;height:10px;gap:4px}
+}
+@media (max-width:520px){
+  body{font-size:16px}
+  nav{height:60px}
+  .logo{width:42px;height:42px}
+  .menu a{padding:0 7px;font-size:15px}
+  .btn{min-height:48px;padding:0 18px}
+  .btns{gap:10px}
+  .zeemed p,.contact .sub{font-size:17px}
+}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav aria-label="Main">
-  <a class="home" href="#top">Sharif Aminu</a>
-  <ul class="menu">
-    <li><a href="#work">Work</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav></div></header>
+<header>
+  <div class="wrap"><nav aria-label="Main">
+    <a class="home" href="#top" aria-label="Sharif Aminu, back to top"><svg class="logo" viewBox="4 1 25 25" fill="none" aria-hidden="true"><path d="M13.4 7.5h-3.8a2.8 2.8 0 0 0 0 5.6h1.8a2.8 2.8 0 0 1 0 5.6H7.6" stroke="#D95F0E" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 19.5 21 7.5l4.5 12" stroke="#D95F0E" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.2 15.4h5.6" stroke="#D95F0E" stroke-width="4.8" stroke-linecap="round"/><path d="M13.4 7.5h-3.8a2.8 2.8 0 0 0 0 5.6h1.8a2.8 2.8 0 0 1 0 5.6H7.6" stroke="#17763F" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 19.5 21 7.5l4.5 12" stroke="#17763F" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.2 15.4h5.6" stroke="#17763F" stroke-width="3.6" stroke-linecap="round"/><path d="M13.4 7.5h-3.8a2.8 2.8 0 0 0 0 5.6h1.8a2.8 2.8 0 0 1 0 5.6H7.6" stroke="#2556D9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 19.5 21 7.5l4.5 12" stroke="#2556D9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.2 15.4h5.6" stroke="#2556D9" stroke-width="2.4" stroke-linecap="round"/><path d="M13.4 7.5h-3.8a2.8 2.8 0 0 0 0 5.6h1.8a2.8 2.8 0 0 1 0 5.6H7.6" stroke="#6E4226" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16.5 19.5 21 7.5l4.5 12" stroke="#6E4226" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.2 15.4h5.6" stroke="#6E4226" stroke-width="1.2" stroke-linecap="round"/></svg></a>
+    <ul class="menu">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav></div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
 
 <main id="top">
   <div class="wrap hero">
-    <div class="hero-grid">
-      <div class="board main-board tilt-l hang">
-        <h1 class="name">Sharif Aminu</h1>
-        <p class="trade">Software developer, Accra</p>
-        <p class="say">I build web apps in Python and JavaScript. Right now I’m building the software for Zeemed Technologies, an electronics and home appliances shop in Accra.</p>
-        <div class="plates">
-          <a class="plate blue" href="#work">See my work</a>
-          <a class="plate white" href="https://github.com/sharifaminuumar">GitHub</a>
-          <a class="plate white" href="https://www.linkedin.com/in/otr-sharif-aminu/">LinkedIn</a>
+    <div class="hero-text">
+      <h1 class="name"><span class="ln"><span>Sharif</span></span><span class="ln"><span>Aminu</span></span></h1>
+      <div class="fade">
+        <p class="trade">Software developer in Accra, Ghana.</p>
+        <p class="intro muted">I build web apps in Python and JavaScript. Right now I’m building the software for Zeemed Technologies, an electronics and home appliances shop in Accra.</p>
+        <div class="btns">
+          <a class="btn solid" href="#work">See my work</a>
+          <a class="btn" href="https://github.com/sharifaminuumar">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/otr-sharif-aminu/">LinkedIn</a>
         </div>
       </div>
-      <div>
-        <div class="board list-board">
-          <h2>What I build</h2>
-          <ul>
-            <li>Websites</li>
-            <li>Web apps</li>
-            <li>Software for shops</li>
-            <li>Website monitoring</li>
-          </ul>
-          <p class="note">Learning next: networking and system administration.</p>
-        </div>
-        <p class="where"><span class="dot" aria-hidden="true"></span><span>It’s <span class="clock" id="clock">now</span> in Accra</span></p>
+    </div>
+    <div class="cable">
+      <div class="wires" aria-hidden="true">
+        <div class="wire st orange" style="--i:0;--d:0ms"></div>
+        <div class="wire orange" style="--i:1;--d:900ms"></div>
+        <div class="wire st green" style="--i:2;--d:300ms"></div>
+        <div class="wire blue" style="--i:3;--d:1500ms"></div>
+        <div class="wire st blue" style="--i:4;--d:600ms"></div>
+        <div class="wire green" style="--i:5;--d:1200ms"></div>
+        <div class="wire st brown" style="--i:6;--d:200ms"></div>
+        <div class="wire brown" style="--i:7;--d:1800ms"></div>
       </div>
+      <p class="now-time"><span class="dot" aria-hidden="true"></span><span>It’s <span class="clock" id="clock">now</span> in Accra</span></p>
     </div>
   </div>
 
-  <section id="work" class="wall-paint">
+  <section id="work" class="rule-top">
     <div class="wrap">
-      <h2 class="head" style="color:var(--red)">Selected work</h2>
-      <p class="sub">Three public projects. Two are live sites, and all three have their code on GitHub.</p>
-      <div class="signs">
-
-        <article class="board pj red hang">
-          <p class="fact">20 universities, 1,100+ programmes</p>
-          <h3>EduPredict Ghana</h3>
+      <div class="section-top">
+        <h2 class="head">Selected work</h2>
+        <p class="muted">Three public projects. Two are live sites, and all three have their code on GitHub.</p>
+      </div>
+      <div class="projects">
+        <article class="pj orange">
+          <div><h3><span>EduPredict Ghana</span></h3><p class="built">Python, Flask, SQLAlchemy, JavaScript</p></div>
           <p>A full-stack web app that works out a student’s WASSCE Best-6 aggregate and checks it against each university’s entry rules. Free, with no account needed.</p>
-          <p class="built">Built with Python, Flask, SQLAlchemy, JavaScript</p>
-          <div class="plates"><a class="plate yellow" href="https://edupredict-ghana.onrender.com">Visit the site</a><a class="plate white" href="https://github.com/sharifaminuumar/university-admission-predictor">View the code</a></div>
+          <div><p class="fact">20 universities, 1,100+ programmes</p>
+            <p class="links"><a href="https://edupredict-ghana.onrender.com">Visit the site</a><a href="https://github.com/sharifaminuumar/university-admission-predictor">View the code</a></p></div>
         </article>
-
-        <article class="board pj blue hang">
-          <p class="fact">Bookings go straight to WhatsApp</p>
-          <h3>SysLab Diagnostics</h3>
+        <article class="pj blue">
+          <div><h3><span>SysLab Diagnostics</span></h3><p class="built">HTML, CSS, JavaScript</p></div>
           <p>A website for SysLab Diagnostics And Wellness Hub, a medical lab: its lab services, ultrasound, health packages and patient support, with forms for appointments and questions.</p>
-          <p class="built">Built with HTML, CSS, JavaScript</p>
-          <div class="plates"><a class="plate yellow" href="https://sharifaminuumar.github.io/syslab">Visit the site</a><a class="plate white" href="https://github.com/sharifaminuumar/syslab">View the code</a></div>
+          <div><p class="fact">Bookings go straight to WhatsApp</p>
+            <p class="links"><a href="https://sharifaminuumar.github.io/syslab">Visit the site</a><a href="https://github.com/sharifaminuumar/syslab">View the code</a></p></div>
         </article>
-
-        <article class="board pj green hang">
-          <p class="fact">Checks the shop site every 5 minutes</p>
-          <h3>zeemed-uptime</h3>
+        <article class="pj green">
+          <div><h3><span>zeemed-uptime</span></h3><p class="built">Python, GitHub Actions</p></div>
           <p>Watches the Zeemed shop website and posts in Slack when it stops opening or comes back. It also warns before the domain or security certificate runs out. Free, on GitHub Actions.</p>
-          <p class="built">Built with Python, GitHub Actions</p>
-          <div class="plates"><a class="plate yellow" href="https://github.com/sharifaminuumar/zeemed-uptime">View the code</a></div>
+          <div><p class="fact">Checks the shop site every 5 minutes</p>
+            <p class="links"><a href="https://github.com/sharifaminuumar/zeemed-uptime">View the code</a></p></div>
         </article>
-
       </div>
     </div>
   </section>
 
-  <section id="zeemed" class="wall-red">
-    <div class="wrap now">
+  <section id="zeemed" class="band green">
+    <div class="wrap zeemed">
       <div>
-        <h2 class="head">Now: Zeemed Technologies</h2>
-        <p class="sub">The shop’s website and the in-store software for sales, stock, profit tracking and customer texts. Most of this code is private, but you can see the shop online.</p>
+        <h2>Now building: Zeemed Technologies</h2>
+        <p>The shop’s website and the in-store software for sales, stock, profit tracking and customer texts. Most of this code is private, but you can see the shop online.</p>
       </div>
-      <div class="plates"><a class="plate white" href="https://zeemedtechnologies.shop">Visit the shop</a></div>
+      <div><a class="btn light" href="https://zeemedtechnologies.shop">Visit the shop</a></div>
     </div>
   </section>
 
-  <section id="about" class="wall-blue">
-    <div class="wrap">
-      <h2 class="head">About me</h2>
-      <div class="about">
-        <div class="text">
-          <p>Most of what I build gets used every day: a shop’s website, the software behind its sales and stock, and small tools that save time.</p>
-          <p>At Zeemed Technologies I build the website and the software behind daily sales, stock and reports, so I see straight away whether something I made actually helps.</p>
-          <p>Next I want to learn networking and system administration properly. I plan to study them at university.</p>
-        </div>
-        <dl class="board facts">
-          <div><dt>Based in</dt><dd>Accra, Ghana</dd></div>
-          <div><dt>Main languages</dt><dd>Python and JavaScript</dd></div>
-          <div><dt>Currently building</dt><dd>Software for <a href="https://zeemedtechnologies.shop">Zeemed Technologies</a></dd></div>
-          <div><dt>Learning next</dt><dd>Networking and system administration</dd></div>
-        </dl>
+  <section id="about" class="band blue">
+    <div class="wrap about">
+      <div>
+        <h2 class="head">About me</h2>
+        <p class="lead">Most of what I build gets used every day: a shop’s website, the software behind its sales and stock, and small tools that save time.</p>
+        <p class="more">At Zeemed Technologies I build the website and the software behind daily sales, stock and reports, so I see straight away whether something I made actually helps.</p>
       </div>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Accra, Ghana</dd></div>
+        <div><dt>Main languages</dt><dd>Python and JavaScript</dd></div>
+        <div><dt>Tools</dt><dd>Flask, SQL, Git, GitHub Actions, Vercel, Render, Supabase</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section id="skills" class="wall-yellow">
+  <section id="contact" class="band brown contact">
     <div class="wrap">
-      <h2 class="head">Tools I use</h2>
-      <div class="board tools">
-        <dl>
-          <div><dt>Backend</dt><dd>Python, Flask, SQLAlchemy, SQL, REST APIs</dd></div>
-          <div><dt>Frontend</dt><dd>JavaScript, HTML, CSS, responsive design</dd></div>
-          <div><dt>Shipping</dt><dd>Git and GitHub, GitHub Actions, Vercel, Render, Supabase</dd></div>
-          <div><dt>Learning</dt><dd>Networking, system administration, Linux, security basics</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact" class="wall-green">
-    <div class="wrap">
-      <h2 class="head" style="color:var(--yellow)">Find me here</h2>
+      <h2 class="head">Find me here</h2>
       <p class="sub">For a project, a job or a question, message me on LinkedIn or GitHub.</p>
       <div class="ways">
-        <a class="board way hang" href="https://www.linkedin.com/in/otr-sharif-aminu/">
-          <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="2" y="2" width="48" height="48" rx="12" fill="#1c3fa6" stroke="#1a1410" stroke-width="3"/><path fill="#fffcf2" d="M14 21h5v17h-5zM16.5 13.5a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM23 21h4.8v2.4c.8-1.3 2.5-2.8 5.2-2.8 5.4 0 6.4 3.5 6.4 8.1V38h-5v-8.1c0-1.9 0-4.4-2.7-4.4s-3.1 2.1-3.1 4.3V38h-5z"/></svg>
-          <span><span class="k">LinkedIn</span><span class="v">Sharif Aminu</span></span>
-        </a>
-        <a class="board way hang" href="https://github.com/sharifaminuumar">
-          <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="2" y="2" width="48" height="48" rx="12" fill="#d7262e" stroke="#1a1410" stroke-width="3"/><path fill="#fffcf2" d="M26 11a15 15 0 0 0-4.7 29.2c.8.1 1-.3 1-.7v-2.6c-4.2.9-5-1.8-5-1.8-.7-1.7-1.7-2.2-1.7-2.2-1.4-.9.1-.9.1-.9 1.5.1 2.3 1.5 2.3 1.5 1.3 2.3 3.5 1.6 4.4 1.2.1-1 .5-1.6.9-2-3.3-.4-6.8-1.7-6.8-7.4 0-1.6.6-3 1.5-4-.1-.4-.7-1.9.1-4 0 0 1.3-.4 4.1 1.5a14 14 0 0 1 7.5 0c2.9-1.9 4.1-1.5 4.1-1.5.8 2.1.3 3.6.1 4 1 1 1.5 2.4 1.5 4 0 5.8-3.5 7-6.8 7.4.5.5 1 1.4 1 2.8v4.1c0 .4.3.9 1 .7A15 15 0 0 0 26 11z"/></svg>
-          <span><span class="k">GitHub</span><span class="v">sharifaminuumar</span></span>
-        </a>
+        <a class="way blue" href="https://www.linkedin.com/in/otr-sharif-aminu/"><span class="k">LinkedIn</span><span class="v">Sharif Aminu</span></a>
+        <a class="way orange" href="https://github.com/sharifaminuumar"><span class="k">GitHub</span><span class="v">sharifaminuumar</span></a>
       </div>
+      <div class="strip" aria-hidden="true">
+        <i class="st orange"></i><i class="orange"></i><i class="st green"></i><i class="blue"></i><i class="st blue"></i><i class="green"></i><i class="st brown"></i><i class="brown"></i>
+      </div>
+      <footer><span>© <span id="yr">2027</span> Sharif Aminu, Accra, Ghana</span><a href="#top">Back to top</a></footer>
     </div>
   </section>
 </main>
-
-<footer><div class="wrap"><span>© <span id="yr">2026</span> Sharif Aminu, Accra, Ghana</span><a href="#top">Back to top</a></div></footer>
+<canvas class="trail" aria-hidden="true"></canvas>
 
 <script>
 {
-  const c=document.getElementById('clock');
-  const tick=()=>{try{c.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Africa/Accra'}).format(new Date());}catch(e){}};
-  tick();setInterval(tick,30000);
-  document.getElementById('yr').textContent=new Date().getFullYear();
+  const root = document.documentElement;
+  const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  const clock = document.getElementById("clock");
+  const tick = () => {
+    try {
+      clock.textContent = new Intl.DateTimeFormat("en-GB", {hour: "2-digit", minute: "2-digit", timeZone: "Africa/Accra"}).format(new Date());
+    } catch (e) {}
+  };
+  tick();
+  setInterval(tick, 30000);
+  document.getElementById("yr").textContent = String(new Date().getFullYear());
+
+  let seen = null;
+  let heroWatch = null;
+
+  const start = () => {
+    if (!("IntersectionObserver" in window)) { root.classList.remove("anim"); return; }
+    root.classList.add("anim", "live");
+    seen = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) {
+          e.target.style.setProperty("--w", e.target.clientWidth + "px");
+          e.target.classList.add("in");
+          seen.unobserve(e.target);
+        }
+      }
+    }, {threshold: 0.35});
+    document.querySelectorAll(".pj, .strip").forEach((el) => seen.observe(el));
+    heroWatch = new IntersectionObserver((entries) => {
+      root.classList.toggle("paused", !entries[0].isIntersecting);
+    });
+    heroWatch.observe(document.querySelector(".cable"));
+  };
+
+  const stop = () => {
+    if (seen) seen.disconnect();
+    if (heroWatch) heroWatch.disconnect();
+    root.classList.remove("anim", "live", "paused");
+    document.querySelectorAll(".in").forEach((el) => el.classList.remove("in"));
+  };
+
+  if (calm.matches) { stop(); } else { start(); }
+  calm.addEventListener("change", () => { if (calm.matches) { stop(); } else { start(); } });
+  // Cable that follows the mouse: desktop mouse only, never with reduced motion
+  const fine = window.matchMedia("(hover: hover) and (pointer: fine)");
+  const cv = document.querySelector("canvas.trail");
+  const ctx = cv && cv.getContext ? cv.getContext("2d") : null;
+  const cols = [[217, 95, 14], [23, 118, 63], [37, 86, 217], [110, 66, 38]];
+  const N = 30;
+  const pts = [];
+  for (let i = 0; i < N; i++) pts.push({x: -100, y: -100});
+  let mx = -100, my = -100, raf = 0, lastMove = 0, fade = 0, on = false, placed = false;
+
+  const size = () => {
+    const r = Math.min(window.devicePixelRatio || 1, 2);
+    cv.width = Math.round(innerWidth * r);
+    cv.height = Math.round(innerHeight * r);
+    ctx.setTransform(r, 0, 0, r, 0, 0);
+  };
+  const colourAt = (f) => {
+    const s = f * (cols.length - 1);
+    const i = Math.min(Math.floor(s), cols.length - 2);
+    const k = s - i;
+    const a = cols[i], b = cols[i + 1];
+    return "rgb(" + Math.round(a[0] + (b[0] - a[0]) * k) + "," + Math.round(a[1] + (b[1] - a[1]) * k) + "," + Math.round(a[2] + (b[2] - a[2]) * k) + ")";
+  };
+  const frame = (now) => {
+    raf = 0;
+    pts[0].x += (mx - pts[0].x) * 0.38;
+    pts[0].y += (my - pts[0].y) * 0.38;
+    let spread = 0;
+    for (let i = 1; i < N; i++) {
+      pts[i].x += (pts[i - 1].x - pts[i].x) * 0.42;
+      pts[i].y += (pts[i - 1].y - pts[i].y) * 0.42;
+      spread += Math.abs(pts[i].x - pts[i - 1].x) + Math.abs(pts[i].y - pts[i - 1].y);
+    }
+    const idle = now - lastMove > 500;
+    fade += ((idle ? 0 : 1) - fade) * 0.12;
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+    if (fade > 0.02) {
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      for (let pass = 0; pass < 2; pass++) {
+        for (let i = 1; i < N; i++) {
+          const f = i / (N - 1);
+          const w = 8 * (1 - f) + 1.5;
+          ctx.globalAlpha = fade * (1 - f * 0.55);
+          ctx.strokeStyle = pass === 0 ? "#ffffff" : colourAt(f);
+          ctx.lineWidth = pass === 0 ? w + 4 : w;
+          ctx.beginPath();
+          const a = pts[i - 1], b = pts[i];
+          const c = pts[Math.min(i + 1, N - 1)];
+          ctx.moveTo(a.x, a.y);
+          ctx.quadraticCurveTo(b.x, b.y, (b.x + c.x) / 2, (b.y + c.y) / 2);
+          ctx.stroke();
+        }
+      }
+      ctx.globalAlpha = fade;
+      ctx.fillStyle = "#22150D";
+      ctx.beginPath();
+      ctx.arc(pts[0].x, pts[0].y, 4.5, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.globalAlpha = 1;
+    }
+    if (on && (fade > 0.02 || spread > 0.5 || !idle)) raf = requestAnimationFrame(frame);
+  };
+  const move = (e) => {
+    if (e.pointerType && e.pointerType !== "mouse") return;
+    mx = e.clientX;
+    my = e.clientY;
+    if (!placed) {
+      for (const p of pts) { p.x = mx; p.y = my; }
+      placed = true;
+    }
+    lastMove = performance.now();
+    if (!raf) raf = requestAnimationFrame(frame);
+  };
+  const leave = () => { lastMove = 0; placed = false; };
+  const trailOn = () => {
+    if (on || !ctx) return;
+    on = true;
+    size();
+    addEventListener("resize", size);
+    addEventListener("pointermove", move, {passive: true});
+    document.addEventListener("pointerleave", leave);
+  };
+  const trailOff = () => {
+    if (!on) return;
+    on = false;
+    removeEventListener("resize", size);
+    removeEventListener("pointermove", move);
+    document.removeEventListener("pointerleave", leave);
+    if (raf) cancelAnimationFrame(raf);
+    raf = 0;
+    placed = false;
+    ctx.clearRect(0, 0, innerWidth, innerHeight);
+  };
+  const trailCheck = () => { if (fine.matches && !calm.matches) { trailOn(); } else { trailOff(); } };
+  trailCheck();
+  fine.addEventListener("change", trailCheck);
+  calm.addEventListener("change", trailCheck);
 }
 </script>
 </body>
